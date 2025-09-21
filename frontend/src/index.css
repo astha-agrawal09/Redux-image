@@ -1,0 +1,11 @@
+
+.cs {
+  display: flex;
+  flex-direction: column;   /* stack items vertically */
+  justify-content: center;  /* center vertically */
+  align-items: center;      /* center horizontally */
+  height: 100vh;            /* take full browser height */
+  text-align: center;       /* optional: center text */
+  background-color: burlywood;
+  color: brown;
+}
